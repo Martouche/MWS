@@ -457,7 +457,7 @@ body.menu-open{overflow:hidden}
 .resa{margin:18px 0 0;border-radius:22px;background:var(--c-bg);padding:16px;scroll-margin-top:100px}
 .resa__titre{font-weight:700;margin:0 0 4px;font-size:15px}
 .resa__info{margin:0 0 10px;font-size:13.5px;color:var(--c-ink-soft)}
-.resa-wa{max-width:1180px;margin:0 auto;padding:clamp(40px,6vw,72px) var(--gutter) 0;scroll-margin-top:80px}
+.resa .resamare-widget-calendar{min-height:60px}
 .phone-box{display:flex;gap:14px;align-items:center;margin-top:14px;padding:14px 16px;border-radius:20px;border:1px dashed #c9d3e6}
 .phone-box svg{width:22px;height:22px;color:var(--c-primary);flex:none}
 .phone-box p{margin:0;font-size:14px;color:var(--c-ink-soft)}

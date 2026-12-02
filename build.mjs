@@ -112,16 +112,16 @@ const robots = () =>
 
 const CSP = [
   "default-src 'self'",
-  "script-src 'self' https://cdn.jsdelivr.net https://www.googletagmanager.com https://www.google-analytics.com",
-  "style-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net",
-  "font-src 'self' data: https://cdn.jsdelivr.net",
+  "script-src 'self' https://webservice.lagenza.fr https://*.lagenza.fr https://*.resactivity.com https://cdn.jsdelivr.net https://www.googletagmanager.com https://www.google-analytics.com",
+  "style-src 'self' 'unsafe-inline' https://webservice.lagenza.fr https://*.lagenza.fr https://*.resactivity.com https://cdn.jsdelivr.net",
+  "font-src 'self' data: https://webservice.lagenza.fr https://*.lagenza.fr https://*.resactivity.com https://cdn.jsdelivr.net",
   "img-src 'self' data: blob: https:",
   "media-src 'self'",
-  "connect-src 'self' https://places.googleapis.com https://*.ingest.sentry.io https://www.google-analytics.com https://region1.google-analytics.com https://www.googletagmanager.com",
-  "frame-src https://wa-nautique-gestion.netlify.app https://www.google.com https://www.googletagmanager.com",
+  "connect-src 'self' https://places.googleapis.com https://webservice.lagenza.fr https://*.lagenza.fr https://*.resactivity.com https://*.ingest.sentry.io https://www.google-analytics.com https://region1.google-analytics.com https://www.googletagmanager.com",
+  "frame-src https://webservice.lagenza.fr https://*.lagenza.fr https://*.resactivity.com https://www.google.com https://www.googletagmanager.com",
   "frame-ancestors 'none'",
   "base-uri 'self'",
-  "form-action 'self'",
+  "form-action 'self' https://*.resactivity.com",
   "object-src 'none'",
   "upgrade-insecure-requests",
 ].join("; ");
