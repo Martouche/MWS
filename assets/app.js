@@ -259,23 +259,18 @@
     document.addEventListener('click', function (e) { if (e.target.closest('[data-consent-open]')) montrer(true); });
   }
 
-  /* ---------- Calendrier Resamare : chargé à l'approche de son affichage ---------- */
-  var resa = $('[data-resa-src]');
-  if (resa) {
-    var chargerResa = function () {
-      if (resa.dataset.charge) return; resa.dataset.charge = '1';
-      var s = document.createElement('script'); s.src = resa.dataset.resaSrc; document.body.appendChild(s);
-    };
-    // Script tiers lourd : attendu jusqu'à la première interaction, puis chargé
-    // dès que le calendrier approche de l'écran.
-    var observer = function () {
-      ['scroll', 'pointermove', 'pointerdown', 'keydown', 'touchstart'].forEach(function (ev) { window.removeEventListener(ev, observer); });
-      if (!('IntersectionObserver' in window)) return chargerResa();
-      var io = new IntersectionObserver(function (en) { if (en[0].isIntersecting) { chargerResa(); io.disconnect(); } }, { rootMargin: '600px 0px' });
-      io.observe(resa);
-    };
-    ['scroll', 'pointermove', 'pointerdown', 'keydown', 'touchstart'].forEach(function (ev) { window.addEventListener(ev, observer, { passive: true }); });
-    $$('a[href="#resa"]').forEach(function (a) { a.addEventListener('click', chargerResa); });
+  /* ---------- Réservation WA Nautique (iframe) : hauteur ajustée au contenu ---------- */
+  var cadresResa = $$('iframe[data-wa-resa]');
+  if (cadresResa.length) {
+    window.addEventListener('message', function (e) {
+      if (e.origin !== 'https://wa-nautique-gestion.netlify.app') return;
+      var d = e.data || {};
+      var f = cadresResa.filter(function (c) { return c.contentWindow === e.source; })[0];
+      if (!f) return;
+      if (d.waResaHeight) f.style.height = d.waResaHeight + 'px';
+      // Changement d'étape dans le module : on ramène le haut du module à l'écran.
+      if (d.waResaScrollTop && f.getBoundingClientRect().top < 0) f.scrollIntoView({ block: 'start' });
+    });
   }
 
   /* ---------- Médias différés ---------- */

@@ -70,11 +70,9 @@ export const site = {
   hote: "www",
 };
 
-/** Widget de réservation Resamare (Lagenza) utilisé par l'ancien site. */
-export const resamare = {
-  script: "https://webservice.lagenza.fr/assets/widgets/calendrier/index.js",
-  api: "https://mandelieu-watersports.resactivity.com/resaApi",
-  couleur: "#2f60ea",
+/** Module de réservation WA Nautique, intégré en iframe sur chaque fiche produit. */
+export const reservationWa = {
+  origine: "https://wa-nautique-gestion.netlify.app",
 };
 
 /** Menu principal (en-tête desktop, tiroir mobile, pied de page). */
