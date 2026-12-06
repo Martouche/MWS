@@ -53,7 +53,6 @@ export const site = {
     siege: "467 boulevard des Écureuils, 06210 Mandelieu-la-Napoule",
   },
 
-  carteCadeau: "https://mandelieu-watersports.resactivity.com/carte-cadeau/",
   partenaire: { nom: "Adrenactive", url: "https://www.adrenactive.com/" },
 
   // Conservé depuis l'ancien site : sans elle, la Search Console perd la propriété.

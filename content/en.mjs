@@ -17,6 +17,7 @@ export const URLS_EN = {
   "/nos-tarifs/": "/en/prices/",
   "/nos-packs/": "/en/packages/",
   "/reservation/": "/en/booking/",
+  "/carte-cadeau/": "/en/gift-card/",
   "/contact/": "/en/contact/",
   "/faq/": "/en/faq/",
   "/randonnee-jet-ski-iles-de-lerins/": "/en/jet-ski-lerins-islands/",
