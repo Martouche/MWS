@@ -19,10 +19,10 @@ npm run test         # build de recette : tout en noindex, robots.txt fermé
 | Dossier / fichier | Rôle |
 |---|---|
 | `content/site.mjs` | Coordonnées, horaires, menu, GTM, vérification Search Console. |
-| `content/produits.mjs` | **Les 21 activités** : prix, âge, durée, identifiant Resamare, textes, balises SEO. Une entrée = une page `/produit/<slug>/` + une carte tarif. |
+| `content/produits.mjs` | **Les 21 activités** : prix, âge, durée, route de réservation WA Nautique, textes, balises SEO. Une entrée = une page `/produit/<slug>/` + une carte tarif. |
 | `content/activites.mjs` | Pages activités (parachute, location, randonnée, bouée, wakeboard, ski nautique). |
 | `content/guides.mjs` | Guides jet ski (`/guides/…`) et page « Îles de Lérins en jet ski ». |
-| `content/en.mjs` | **Version anglaise** (`/en/…`) : URLs, textes des pages, fiches, FAQ. Seuls les textes y figurent ; prix, photos et identifiants Resamare restent dans les fichiers français. |
+| `content/en.mjs` | **Version anglaise** (`/en/…`) : URLs, textes des pages, fiches, FAQ. Seuls les textes y figurent ; prix, photos et routes de réservation restent dans les fichiers français. |
 | `content/faq.mjs` | FAQ (page `/faq/` + questions reprises sur les pages activités, balisage `FAQPage`). |
 | `content/avis.mjs` | Avis Google affichés (repris du widget Trustindex de l'ancien site). |
 | `content/redirections.mjs` | Redirections 301 des anciennes URLs sans page. |
@@ -32,7 +32,7 @@ npm run test         # build de recette : tout en noindex, robots.txt fermé
 | `lib/composants.mjs` | Composants du style (cartes prix, packs, avis, contact, FAQ…). |
 | `lib/pages/` | Gabarits : accueil, activité, fiche produit, autres pages. |
 | `assets/styles.css` | CSS de la maquette + composants des pages intérieures. Minifié et inliné au build. |
-| `assets/app.js` | Menus, carrousel, onglets, cookies, calendrier Resamare différé, formulaire mineur. |
+| `assets/app.js` | Menus, carrousel, onglets, cookies, hauteur de l’iframe de réservation, formulaire mineur. |
 | `assets/images/` | Photos en AVIF + WebP, 7 largeurs (160 → 2048 px), générées par `tools/medias.mjs`. |
 | `assets/videos/` | Vidéos H.264 720p sans son (126 Mo → 16 Mo). |
 | `tools/scraper.mjs` | Aspiration de l'ancien site : textes, metas, médias (`scrape/`). |
@@ -43,8 +43,8 @@ npm run test         # build de recette : tout en noindex, robots.txt fermé
 ## Modifier le site
 
 - **Un tarif, un texte, un horaire** → `content/`, puis `npm run verify`.
-- **Ajouter une activité** → une entrée dans `content/produits.mjs` (slug, prix, `resaId`
-  Resamare, images). Page, carte tarif, sitemap et données structurées suivent.
+- **Ajouter une activité** → une entrée dans `content/produits.mjs` (slug, prix, `resa` :
+  route `#resa-…` du module WA Nautique, images). Page, carte tarif, sitemap et données structurées suivent.
 - **Vidéo de fond dans le hero** → déposer la vidéo dans `medias-source/`, la déclarer dans
   `videos` de `lib/medias.mjs` avec `hero: true` (extrait `debut`/`fin`, cadrage `cadrageY` ou
   plan par plan `cadrages`), lancer `npm run medias -- --videos`, puis ajouter `video: "<clé>"`
@@ -115,8 +115,8 @@ sur toutes les pages testées ; performance 99–100 en desktop, 95–99 en mobi
 - `<picture>` AVIF/WebP + `srcset`, `width`/`height` partout (CLS = 0), image principale
   en `fetchpriority="high"`, le reste en `loading="lazy"`.
 - Police variable auto-hébergée, préchargée, `font-display: swap`.
-- Calendrier Resamare (~400 ko de JS tiers) chargé à l'approche, après la première
-  interaction ; carte Google chargée au clic ; Google Tag Manager chargé **uniquement
+- Module de réservation WA Nautique en iframe `loading="lazy"` sous chaque fiche (le domaine du
+  module n’accepte d’être affiché que sur mandelieu-watersports.com, pas en local) ; carte Google chargée au clic ; Google Tag Manager chargé **uniquement
   après consentement**.
 
 ## Mise en ligne sur OVH (remplacement de l’ancien WordPress)
