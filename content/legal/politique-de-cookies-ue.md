@@ -27,10 +27,15 @@ Statistiques — déposés uniquement si vous cliquez sur « Accepter ».
 - Expiration : 13 mois
 - Fonction : mesurer la fréquentation du site et les pages consultées, de manière agrégée.
 - Partage de données : Google Ireland Ltd. Pour plus d’informations, veuillez lire la déclaration de confidentialité de Google.
-### Calendrier de réservation Resamare
-Fonctionnel — chargé uniquement sur les pages de réservation.
-- Fonction : afficher les disponibilités et enregistrer votre réservation.
-- Partage de données : Lagenza (Resamare), prestataire de réservation, selon sa propre politique de confidentialité.
+### Module de réservation et de bons cadeaux WA Nautique
+Fonctionnel — chargé uniquement sur les pages activités, les fiches produit et les pages Réservation, Nos packs et Carte cadeau.
+- Fonction : afficher les disponibilités, enregistrer votre réservation, acheter ou utiliser un bon cadeau.
+- Stockage : aucun cookie publicitaire ni de mesure d’audience. Le module peut utiliser le stockage local du navigateur pour le bon déroulement de votre réservation.
+- Partage de données : WA Nautique, éditeur du module. Le module est hébergé par Netlify et ses données par Supabase, sous-traitants techniques.
+### Paiement en ligne PayPlug
+Utilisé uniquement lorsque vous réglez un acompte ou un bon cadeau en ligne.
+- Fonction : traiter votre paiement de manière sécurisée ; vos données bancaires sont saisies chez PayPlug et ne nous sont jamais transmises.
+- Partage de données : PayPlug, prestataire de paiement, selon sa propre politique de confidentialité et de cookies.
 ### Carte Google Maps
 Chargée uniquement lorsque vous cliquez sur « Afficher la carte » sur la page Contact.
 - Partage de données : Google Ireland Ltd.
