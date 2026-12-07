@@ -82,6 +82,13 @@ a.lang__opt:hover{color:var(--c-primary);background:rgba(255,255,255,.65)}
 @media (min-width:640px){.lang__opt{min-width:36px;padding:0 10px}}
 @media (max-width:399px){.header{gap:6px}.header .logo img{height:28px}.header .header__call,.header .burger{width:44px;min-height:44px;height:44px}}
 @media (max-width:349px){.header .lang{display:none}}
+/* Bon cadeau : pastille dans le bandeau (2e ligne du bandeau sur mobile et tablette) */
+.header__gift{flex:none;display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:40px;padding:0 16px;border-radius:999px;
+  border:1.5px solid rgba(47,96,234,.28);background:rgba(255,255,255,.75);color:var(--c-ink);font-size:14px;font-weight:600;text-decoration:none;white-space:nowrap;transition:border-color .2s,background .2s,color .2s}
+.header__gift .gift__ico{font-size:17px;line-height:1}
+.header__gift .gift__court{display:none}
+.header__gift:hover,.header__gift[aria-current]{border-color:var(--c-primary);background:#fff;color:var(--c-primary)}
+
 .header__call{flex:none;width:48px;min-height:48px;padding:0;gap:8px;border-radius:14px;background:rgba(255,255,255,.6)}
 .header__call span{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
 .btn .ico--tel{transition:transform .35s}
@@ -323,10 +330,8 @@ body.menu-open{overflow:hidden}
 /* ========== DESKTOP ========== */
 @media (min-width:1100px){
   .header{padding:10px 12px 10px 24px;top:14px}
-  .nav{display:block;margin-right:auto}
   .header__cta{display:inline-flex}
   .header__call{margin-right:-4px}
-  .logo{margin-right:24px}
   .drawer__panel{left:auto;width:440px;transform:translateX(102%);border-radius:28px 0 0 28px}
   .drawer.is-open .drawer__panel{transform:none}
   .hero__arrow{display:grid}
@@ -617,7 +622,38 @@ body.menu-open .mcta,body.consent-open .mcta{transform:translateY(160%)}
   .sig{border-style:solid}
 }
 
+/* Bandeau complet (menu + drapeaux + bon cadeau + appel + Réserver) : à partir de 1280 px.
+   Le burger disparaît (le menu est visible), les langues passent en drapeaux seuls,
+   la pastille cadeau s'allonge avec la largeur disponible. */
 @media (min-width:1280px){
-  .header__call{width:auto;padding:0 18px;border-radius:999px}
-  .header__call span{position:static;width:auto;height:auto;overflow:visible;clip:auto}
+  .header{width:min(1400px,calc(100% - 24px));gap:10px}
+  .nav{display:block;margin-right:auto}
+  .logo{margin-right:16px}
+  .nav__link{padding:10px 12px}
+  .header .burger{display:none}
+  .header .lang__code{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+  .header .lang__opt{min-width:36px;padding:0 8px}
+  .header__gift{width:44px;min-height:44px;padding:0}
+  .header__gift .gift__long{display:none}
 }
+@media (min-width:1360px){
+  .header__gift{width:auto;padding:0 16px}
+  .header__gift .gift__court{display:inline}
+}
+@media (min-width:1460px){
+  .header__gift .gift__court{display:none}
+  .header__gift .gift__long{display:inline}
+}
+
+/* Bandeau sur deux lignes (pastille bon cadeau) : on décale le haut des pages */
+@media (max-width:1279px){
+  .header{flex-wrap:wrap;row-gap:6px}
+  .header__gift{order:9;flex-basis:100%;min-height:36px;margin-left:-10px;font-size:13.5px}
+  .hero__content{padding-top:160px}
+  .hero--page .hero__content,.pdp{padding-top:154px}
+  .page-head{padding-top:170px}
+  .notfound{padding-top:182px}
+  html{scroll-padding-top:132px}
+}
+@media (max-width:479px){.header{column-gap:6px;padding-left:12px}.header .header__gift{margin-left:-4px}.header .lang__opt{min-width:32px;padding:0 6px}}
+@media (max-width:399px){.header .logo img{height:26px;width:auto}}
