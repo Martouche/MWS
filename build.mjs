@@ -167,6 +167,8 @@ function vercel() {
 
 function htaccess() {
   const r301 = redirections
+    // Cible absolue : avec une cible relative, OVH renvoie une adresse en « :443 ».
+    .map(([de, vers]) => [de, vers.startsWith("/") ? site.domaine + vers : vers])
     .map(([de, vers]) => (de.endsWith("*") ? `RedirectMatch 301 ^${de.slice(0, -1)}.*$ ${vers}` : `RedirectMatch 301 ^${de.replace(/\./g, "\\.")}?$ ${vers}`))
     .join("\n");
   return `# Mandelieu Watersports — configuration Apache (OVH, o2switch…). Généré par build.mjs.
