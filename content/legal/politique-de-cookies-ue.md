@@ -28,7 +28,7 @@ Statistiques — déposés uniquement si vous cliquez sur « Accepter ».
 - Fonction : mesurer la fréquentation du site et les pages consultées, de manière agrégée.
 - Partage de données : Google Ireland Ltd. Pour plus d’informations, veuillez lire la déclaration de confidentialité de Google.
 ### Module de réservation et de bons cadeaux WA Nautique
-Fonctionnel — chargé uniquement sur les pages activités, les fiches produit et les pages Réservation, Nos packs et Carte cadeau.
+Fonctionnel — chargé uniquement sur les pages activités, les fiches produit et les pages Réservation, Nos packs et Bon cadeau.
 - Fonction : afficher les disponibilités, enregistrer votre réservation, acheter ou utiliser un bon cadeau.
 - Stockage : aucun cookie publicitaire ni de mesure d’audience. Le module peut utiliser le stockage local du navigateur pour le bon déroulement de votre réservation.
 - Partage de données : WA Nautique, éditeur du module. Le module est hébergé par Netlify et ses données par Supabase, sous-traitants techniques.

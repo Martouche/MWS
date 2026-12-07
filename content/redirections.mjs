@@ -34,6 +34,10 @@ export const redirections = [
   ["/en/product/water-ski-lesson-child/", "/en/product/water-ski-lesson/"],
   ["/en/product/water-ski-lesson-adult/", "/en/product/water-ski-lesson/"],
 
+  // « Carte cadeau » devenue « Bon cadeau ».
+  ["/carte-cadeau/", "/bon-cadeau/"],
+  ["/en/gift-card/", "/en/gift-voucher/"],
+
   // Pages internes / de test de l'ancien site.
   ["/employe-admin/", "/"],
   ["/client-admin/", "/"],

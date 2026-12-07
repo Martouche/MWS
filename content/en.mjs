@@ -17,7 +17,7 @@ export const URLS_EN = {
   "/nos-tarifs/": "/en/prices/",
   "/nos-packs/": "/en/packages/",
   "/reservation/": "/en/booking/",
-  "/carte-cadeau/": "/en/gift-card/",
+  "/bon-cadeau/": "/en/gift-voucher/",
   "/contact/": "/en/contact/",
   "/faq/": "/en/faq/",
   "/randonnee-jet-ski-iles-de-lerins/": "/en/jet-ski-lerins-islands/",
@@ -885,7 +885,7 @@ export const guidesEn = {
         "<p>Our prices include VAT (20%). If the weather is unfavourable, the activity is postponed or 100% refunded.</p>",
       ] },
       { titre: "How to pay less", html: [
-        "<ul><li><strong>Share the jet ski</strong>: the price is the same for one or two people.</li><li><strong>Combine activities</strong>: the <a href=\"/en/product/parasailing-jet-ski-package/\">parasailing + jet ski package</a> is €85 per person (for 2 people).</li><li><strong>Give it as a gift</strong>: a gift card is available online.</li></ul>",
+        "<ul><li><strong>Share the jet ski</strong>: the price is the same for one or two people.</li><li><strong>Combine activities</strong>: the <a href=\"/en/product/parasailing-jet-ski-package/\">parasailing + jet ski package</a> is €85 per person (for 2 people).</li><li><strong>Give it as a gift</strong>: a gift voucher is available online.</li></ul>",
       ] },
       { titre: "And elsewhere around Cannes?", html: [
         "<p>As a rough guide, around the Bay of Cannes, half an hour of jet ski with no licence usually costs between €90 and €120 depending on the machine and the departure point. Always compare what is included (fuel, insurance, briefing) and check whether the price is per person or per jet ski.</p>",

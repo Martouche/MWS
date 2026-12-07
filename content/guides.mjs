@@ -109,7 +109,7 @@ export const guides = {
       {
         titre: "Comment payer moins cher ?",
         html: [
-          "<ul><li><strong>Partagez le jet ski à deux</strong> : le prix est le même pour une ou deux personnes.</li><li><strong>Combinez les activités</strong> : le <a href=\"/produit/parachute-ascensionnel-jet-ski/\">pack parachute ascensionnel + jet ski</a> est à 85 € par personne (pour 2 personnes).</li><li><strong>Offrez-le</strong> : une carte cadeau est disponible à l’achat en ligne.</li></ul>",
+          "<ul><li><strong>Partagez le jet ski à deux</strong> : le prix est le même pour une ou deux personnes.</li><li><strong>Combinez les activités</strong> : le <a href=\"/produit/parachute-ascensionnel-jet-ski/\">pack parachute ascensionnel + jet ski</a> est à 85 € par personne (pour 2 personnes).</li><li><strong>Offrez-le</strong> : un bon cadeau est disponible à l’achat en ligne.</li></ul>",
         ],
       },
       {
