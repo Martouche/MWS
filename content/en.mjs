@@ -36,14 +36,12 @@ export const SLUGS_EN = {
   "bouee-tractee-adulte": "tube-ride-adult",
   "bouee-tractee-enfant": "tube-ride-child",
   "wakeboard-tour-simple": "wakeboard-single-ride",
-  "wakeboard-lecon-enfant": "wakeboard-lesson-child",
-  "wakeboard-lecon-adulte": "wakeboard-lesson-adult",
+  "wakeboard-lecon-adulte": "wakeboard-lesson",
   "wakesurf-tour-simple": "wakesurf-single-ride",
   "wakesurf-lecon-enfant": "wakesurf-lesson-child",
   "wakesurf-lecon-adulte": "wakesurf-lesson-adult",
   "ski-nautique-tour-simple": "water-ski-single-ride",
-  "ski-nautique-lecon-enfant": "water-ski-lesson-child",
-  "ski-nautique-lecon-adulte": "water-ski-lesson-adult",
+  "ski-nautique-lecon-adulte": "water-ski-lesson",
   "pack-parachute-ascensionnel-bouee-tractee": "parasailing-tube-ride-package",
   "parachute-ascensionnel-jet-ski": "parasailing-jet-ski-package",
 };
@@ -226,7 +224,7 @@ export const produitsEn = {
   "bouee-tractee-adulte": {
     nom: "Tube Ride – Adult",
     unite: "per person",
-    age: "From 10 years old",
+    age: "From 12 years old",
     title: "Towable Tube Ride near Cannes – Mandelieu | Adult",
     description: "Towable tube ride in Mandelieu, near Cannes and Théoule: up to 8 people, no booking needed. €25 per person. Come and have a laugh!",
     accroche: "Up to 8 people on the tube at once. Hold on tight, it’s going to be bumpy!",
@@ -243,7 +241,7 @@ export const produitsEn = {
   "bouee-tractee-enfant": {
     nom: "Tube Ride – Child",
     unite: "per person",
-    age: "Aged 3 to 10",
+    age: "Aged 3 to 12",
     title: "Towable Tube Ride for Kids near Cannes – Mandelieu",
     description: "Tube rides for kids in Mandelieu, near Cannes and Théoule: speed adapted to their age, up to 8 people, no booking needed. €20 per person.",
     accroche: "Kids love it: speed adapted to their age, laughs guaranteed.",
@@ -260,6 +258,7 @@ export const produitsEn = {
   "wakeboard-tour-simple": {
     nom: "Wakeboard Single Ride",
     unite: "per person",
+    dureeTexte: "10 minutes",
     age: "All ages",
     title: "Wakeboarding near Cannes – Mandelieu | Single Ride",
     description: "Wakeboard ride in Mandelieu, near Cannes and Théoule, with a state-qualified instructor. €35 per person. Book online!",
@@ -270,32 +269,22 @@ export const produitsEn = {
     ],
     points: WATERSPORTS_POINTS,
   },
-  "wakeboard-lecon-enfant": {
-    nom: "Wakeboard Lesson – Child",
-    unite: "per person",
-    age: "From 10 years old",
-    title: "Wakeboard Lesson for Kids near Cannes – Mandelieu",
-    description: "Wakeboard lesson for children in Mandelieu, near Cannes and Théoule, with a state-qualified instructor. €45 per person. Book online!",
-    accroche: "Progress from the very first ride with a professional instructor.",
-    texte: [
-      "Make progress with a professional instructor from your first ride. He gives young riders the keys to get up, find their balance and gain confidence.",
-      "In a friendly atmosphere, from beginner to improver: have fun on the water while learning.",
-    ],
-    points: WATERSPORTS_POINTS,
-  },
+
   "wakeboard-lecon-adulte": {
-    nom: "Wakeboard Lesson – Adult",
+    nom: "Wakeboard Lesson (15 min)",
     unite: "per person",
-    age: "From 13 years old",
-    title: "Wakeboard Lesson near Cannes – Mandelieu | Adult",
-    description: "Wakeboard lesson in Mandelieu, near Cannes and Théoule, with a state-qualified instructor, beginner or advanced. €55 per person. Book online!",
-    accroche: "Beginner or advanced: a state-qualified instructor just for you.",
+    dureeTexte: "15 minutes",
+    age: "Children and adults",
+    title: "Wakeboard Lesson near Cannes – Mandelieu (15 min)",
+    description: "15-minute wakeboard lesson in Mandelieu, near Cannes and Théoule, for children and adults, with a state-qualified instructor. €50 per person.",
+    accroche: "Beginner or advanced: 15 minutes alone behind the boat with a state-qualified instructor.",
     texte: [
-      "Beginners learn to get up and hold the wake. More advanced riders get help from their driver to master new tricks.",
+      "Beginners learn to get up and hold the wake; younger riders quickly find their balance and gain confidence. More advanced riders get help from their driver to master new tricks.",
       "Wakeboarding gives you that gliding feeling very quickly: in a friendly atmosphere, progress at your own pace in the Bay of Mandelieu.",
     ],
     points: WATERSPORTS_POINTS,
   },
+
   "wakesurf-tour-simple": {
     nom: "Wakesurf Single Ride",
     unite: "per person",
@@ -338,6 +327,7 @@ export const produitsEn = {
   "ski-nautique-tour-simple": {
     nom: "Water Ski Single Ride",
     unite: "per person",
+    dureeTexte: "10 minutes",
     age: "All ages",
     title: "Water Skiing near Cannes – Mandelieu | Single Ride",
     description: "Water ski ride in Mandelieu, near Cannes and Théoule, with a state-qualified instructor. €35 per person. Book online!",
@@ -348,32 +338,22 @@ export const produitsEn = {
     ],
     points: WATERSPORTS_POINTS,
   },
-  "ski-nautique-lecon-enfant": {
-    nom: "Water Ski Lesson – Child",
-    unite: "per lesson",
-    age: "From 10 years old",
-    title: "Water Ski Lesson for Kids near Cannes – Mandelieu",
-    description: "Water ski lesson for children in Mandelieu, near Cannes and Théoule, with a state-qualified instructor. €45 per lesson. Book online!",
-    accroche: "Water skiing, the most instinctive board sport: ideal to start young.",
-    texte: [
-      "From the first rides, children discover a unique gliding feeling: water skiing is the quickest board sport to learn.",
-      "Their instructor helps them get up, keep their balance and follow the boat with confidence. Book a morning slot, when the sea is calm.",
-    ],
-    points: WATERSPORTS_POINTS,
-  },
+
   "ski-nautique-lecon-adulte": {
-    nom: "Water Ski Lesson – Adult",
+    nom: "Water Ski Lesson (15 min)",
     unite: "per person",
-    age: "From 13 years old",
-    title: "Water Ski Lesson near Cannes – Mandelieu | Adult",
-    description: "Water ski lesson in Mandelieu, near Cannes and Théoule, with a state-qualified instructor, beginner or advanced. €55 per person. Book online!",
-    accroche: "From beginner to advanced: progress with a state-qualified instructor.",
+    dureeTexte: "15 minutes",
+    age: "Children and adults",
+    title: "Water Ski Lesson near Cannes – Mandelieu (15 min)",
+    description: "15-minute water ski lesson in Mandelieu, near Cannes and Théoule, for children and adults, with a state-qualified instructor. €50 per person.",
+    accroche: "The most instinctive board sport: 15 minutes with a state-qualified instructor, from a young age.",
     texte: [
-      "Water skiing gives you that gliding feeling very quickly because it is so instinctive. Beginners get the keys to get up; more advanced skiers get help to master new moves.",
+      "Water skiing gives you that gliding feeling very quickly because it is so instinctive. Beginners, children or adults, get the keys to get up; more advanced skiers get help to master new moves.",
       "In a friendly atmosphere, from beginner to improver, with a state-qualified instructor.",
     ],
     points: WATERSPORTS_POINTS,
   },
+
   "pack-parachute-ascensionnel-bouee-tractee": {
     nom: "Parasailing + Tube Ride Package",
     court: "Parasailing & Tube*",
@@ -384,7 +364,7 @@ export const produitsEn = {
     accroche: "One parasailing flight + one tube ride: 30 minutes of activities at the best price.",
     texte: [
       "Fly off for new thrills and enjoy a 360° panorama between sky and sea, then hold on tight to the handles: the tube ride is going to be bumpy!",
-      "Maximum combined weight for parasailing: 240 kg (up to 5 people). Package for 2 people.",
+      "Maximum combined weight for parasailing: 245 kg (up to 5 people). Package for 2 people.",
     ],
     points: PARASAILING_POINTS,
     pointsTitre: "Enjoy parasailing and a tube ride",
@@ -399,7 +379,7 @@ export const produitsEn = {
     accroche: "One parasailing flight + 30 minutes of jet ski, no licence needed: the perfect combo.",
     texte: [
       "Fly off for new thrills and enjoy a 360° panorama between sky and sea, then take the controls of a jet ski for 30 minutes, no licence needed, supervised by an instructor.",
-      "Maximum combined weight for parasailing: 240 kg. Package for 2 people.",
+      "Maximum combined weight for parasailing: 245 kg. Package for 2 people.",
     ],
     points: PARASAILING_POINTS,
     pointsTitre: "Enjoy parasailing and jet ski",
@@ -437,7 +417,7 @@ export const activitesEn = {
       titre: "Key facts",
       items: [
         ["From age 3", "Children welcome with an adult.", "enfant"],
-        ["Up to 5 under the canopy", "Fly as two, three, four or five, within 240 kg combined.", "parachute"],
+        ["Up to 5 under the canopy", "Fly as two, three, four or five, within 245 kg combined.", "parachute"],
         ["State-licensed pilot", "A professional team equips you and stays with you at every step.", "medaille"],
         ["No vertigo", "No direct contact with the ground, so no feeling of vertigo. No need to swim.", "nuage"],
       ],
@@ -657,7 +637,7 @@ export const activitesEn = {
     h1: "Wakeboarding & wakesurfing in Mandelieu – Théoule",
     kicker: "A unique gliding feeling",
     tagline: "Beginners · Improvers · State-qualified instructor",
-    faits: [["Single ride", "€35"], ["Lesson", "from €45"], ["Mornings", "calm sea"]],
+    faits: [["Single ride", "€35"], ["Lesson", "€50"], ["Mornings", "calm sea"]],
     tarifsTitre: "Wakeboard & wakesurf: our prices",
     intro: {
       eyebrow: "Board sports",
@@ -694,7 +674,7 @@ export const activitesEn = {
     h1: "Water skiing in Mandelieu – Théoule",
     kicker: "The quickest board sport to learn",
     tagline: "From a young age · State-qualified instructor",
-    faits: [["Single ride", "€35"], ["Lesson", "from €45"], ["No", "age limit"]],
+    faits: [["Single ride", "€35"], ["Lesson", "€50"], ["No", "age limit"]],
     intro: {
       eyebrow: "Board sports",
       titre: "Water skiing in Mandelieu, from a young age",
@@ -730,7 +710,7 @@ export const questionsEn = [
   { q: "How do I book parasailing?", r: ["Three simple steps:", "1. Check the participants’ ages: flights are open from age 3, children with an adult.", "2. Book your slot online from the flight page (secure deposit) or by phone on +33 6 65 48 06 06.", "3. Meet us at the Mandelieu Watersports centre on La Rague beach."], pages: ["parachute-ascensionnel"] },
   { q: "Do I need to be able to swim to go parasailing?", r: "No. Take-off and landing are on the boat’s platform: you never go in the water. Your hands stay free during the whole flight, which you can do in your swimsuit or in your clothes.", pages: ["parachute-ascensionnel"] },
   { q: "Will I get vertigo while parasailing?", r: "No: you have no direct contact with the ground, so there is no feeling of vertigo.", pages: ["parachute-ascensionnel"] },
-  { q: "How many people can fly together?", r: "Up to 5 people fly together under the canopy, within a combined weight of 240 kg.", pages: ["parachute-ascensionnel"] },
+  { q: "How many people can fly together?", r: "Up to 5 people fly together under the canopy, within a combined weight of 245 kg.", pages: ["parachute-ascensionnel"] },
   { q: "Where can I ride a jet ski in Cannes?", r: "For jet ski near Cannes with no licence, come to Mandelieu Watersports. Our centre in Mandelieu offers jet ski rental and guided tours to explore the Bay of Cannes, the Lérins Islands and the Esterel.", pages: ["location-jet-ski", "randonnee-jet-ski"] },
   { q: "How much does a jet ski cost?", r: ["Jet ski rental, no licence: €90 for 30 minutes, €120 for 45 minutes and €160 for one hour (price per jet ski, alone or for two).", "Jet ski tours: €130 for the sunset or midday tour (over 1 hour), €200 for the 2-hour breakfast tour to the Lérins Islands and the Esterel."], pages: ["location-jet-ski", "randonnee-jet-ski"] },
   { q: "Can I ride a jet ski without a licence?", r: "Yes. At Mandelieu Watersports, our rentals and tours need no boat licence and are supervised by qualified instructors. Drivers must be at least 16.", pages: ["location-jet-ski", "randonnee-jet-ski"] },
@@ -763,12 +743,12 @@ export const zonePourEn = {
 export const packsEn = {
   "pack-parachute-ascensionnel-bouee-tractee": {
     kicker: "Parasailing + Tube Ride",
-    ticks: ["<strong>Parasailing + tube:</strong> one parasailing flight + one tube ride (30 min of activities)", "Activity for 2 people", "Maximum combined weight for parasailing: 240 kg (up to 5 people)"],
+    ticks: ["<strong>Parasailing + tube:</strong> one parasailing flight + one tube ride (30 min of activities)", "Activity for 2 people", "Maximum combined weight for parasailing: 245 kg (up to 5 people)"],
     resume: "One parasailing flight + one tube ride · for 2 people",
   },
   "parachute-ascensionnel-jet-ski": {
     kicker: "Parasailing + Jet Ski Rental",
-    ticks: ["<strong>Parasailing + jet ski:</strong> one parasailing flight + 30 minutes of jet ski", "Activity for 2 people", "Maximum combined weight for parasailing: 240 kg", "Jet ski supervised by an instructor, no boat licence needed"],
+    ticks: ["<strong>Parasailing + jet ski:</strong> one parasailing flight + 30 minutes of jet ski", "Activity for 2 people", "Maximum combined weight for parasailing: 245 kg", "Jet ski supervised by an instructor, no boat licence needed"],
     resume: "One parasailing flight + 30 min of jet ski, no licence · for 2 people",
   },
 };

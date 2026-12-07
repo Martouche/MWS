@@ -26,6 +26,14 @@ export const redirections = [
   ["/categorie-produit/wakesurf/", "/wakeboard/"],
   ["/categorie-produit/*", "/nos-tarifs/"],
 
+  // Leçons enfant / adulte regroupées en une seule leçon (module de réservation WA Nautique).
+  ["/produit/wakeboard-lecon-enfant/", "/produit/wakeboard-lecon-adulte/"],
+  ["/produit/ski-nautique-lecon-enfant/", "/produit/ski-nautique-lecon-adulte/"],
+  ["/en/product/wakeboard-lesson-child/", "/en/product/wakeboard-lesson/"],
+  ["/en/product/wakeboard-lesson-adult/", "/en/product/wakeboard-lesson/"],
+  ["/en/product/water-ski-lesson-child/", "/en/product/water-ski-lesson/"],
+  ["/en/product/water-ski-lesson-adult/", "/en/product/water-ski-lesson/"],
+
   // Pages internes / de test de l'ancien site.
   ["/employe-admin/", "/"],
   ["/client-admin/", "/"],

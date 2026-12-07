@@ -30,7 +30,7 @@ export const questions = [
   },
   {
     q: "Combien de personnes peuvent voler ensemble ?",
-    r: "Jusqu’à 5 personnes volent en même temps sous la voile, dans la limite de 240 kg cumulés.",
+    r: "Jusqu’à 5 personnes volent en même temps sous la voile, dans la limite de 245 kg cumulés.",
     pages: ["parachute-ascensionnel"],
   },
   {

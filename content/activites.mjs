@@ -44,7 +44,7 @@ export const activites = {
       titre: "L’essentiel",
       items: [
         ["Dès 3 ans", "Accessible aux enfants accompagnés d’un adulte.", "enfant"],
-        ["Jusqu’à 5 sous la voile", "Volez à deux, trois, quatre ou cinq, dans la limite de 240 kg cumulés.", "parachute"],
+        ["Jusqu’à 5 sous la voile", "Volez à deux, trois, quatre ou cinq, dans la limite de 245 kg cumulés.", "parachute"],
         ["Pilote breveté d’État", "Une équipe professionnelle vous équipe et vous accompagne à chaque étape.", "medaille"],
         ["Pas de vertige", "Aucun contact direct avec le sol : la sensation de vertige n’existe pas. Pas besoin de savoir nager.", "nuage"],
       ],
@@ -293,7 +293,7 @@ export const activites = {
     kicker: "Des sensations de glisse uniques",
     tagline: "Initiation · Perfectionnement · Moniteur breveté d’État",
     hero: "wakeboard",
-    faits: [["Tour simple", "35 €"], ["Leçon", "dès 45 €"], ["Le matin", "mer calme"]],
+    faits: [["Tour simple", "35 €"], ["Leçon", "50 €"], ["Le matin", "mer calme"]],
     categories: ["wakeboard", "wakesurf"],
     tarifsTitre: "Wakeboard & wakesurf : nos tarifs",
     intro: {
@@ -337,7 +337,7 @@ export const activites = {
     kicker: "Le sport de glisse le plus rapide à assimiler",
     tagline: "Dès le plus jeune âge · Moniteur diplômé d’État",
     hero: "ski-nautique",
-    faits: [["Tour simple", "35 €"], ["Leçon", "dès 45 €"], ["Sans", "limite d’âge"]],
+    faits: [["Tour simple", "35 €"], ["Leçon", "50 €"], ["Sans", "limite d’âge"]],
     categories: ["ski"],
     intro: {
       eyebrow: "Session glisse",
