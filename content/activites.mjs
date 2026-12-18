@@ -286,16 +286,16 @@ export const activites = {
 
   wakeboard: {
     url: "/wakeboard/",
-    title: "Wakeboard & Wakesurf Mandelieu – Théoule, Cannes",
-    description: "Wakeboard et wakesurf à Mandelieu, près de Théoule et Cannes : tour dès 35 €, leçons avec moniteur breveté d’État, sur mer calme le matin. Réservez !",
+    title: "Wakeboard Mandelieu – Théoule, Cannes | Tours & Leçons",
+    description: "Wakeboard à Mandelieu, près de Théoule et Cannes : tour dès 35 €, leçons avec moniteur breveté d’État, sur mer calme le matin. Réservez !",
     nom: "Wakeboard",
-    h1: "Wakeboard & wakesurf à Mandelieu – Théoule",
+    h1: "Wakeboard à Mandelieu – Théoule",
     kicker: "Des sensations de glisse uniques",
     tagline: "Initiation · Perfectionnement · Moniteur breveté d’État",
     hero: "wakeboard",
     faits: [["Tour simple", "35 €"], ["Leçon", "50 €"], ["Le matin", "mer calme"]],
-    categories: ["wakeboard", "wakesurf"],
-    tarifsTitre: "Wakeboard & wakesurf : nos tarifs",
+    categories: ["wakeboard"],
+    tarifsTitre: "Wakeboard : nos tarifs",
     intro: {
       eyebrow: "Session glisse",
       titre: "Wakeboard dans le golfe de la Napoule : dès vos premiers tours",
@@ -303,7 +303,7 @@ export const activites = {
         "Tracté par un bateau comme en ski nautique, mais en position « de côté » (comme en snowboard ou en skateboard), vous surfez la vague après quelques essais, voire tentez des sauts en prenant appui sur celle-ci.",
         "Le wakeboard est sans aucun doute un des sports de glisse aquatique les plus accessibles. Dans une ambiance conviviale, de l’initiation au perfectionnement, encadré par un moniteur breveté d’État : un sport de glisse pour tous.",
       ],
-      image: "wakesurf",
+      image: "ski-nautique-baie",
     },
     essentiel: {
       titre: "Pourquoi le wakeboard chez nous ?",
@@ -313,18 +313,7 @@ export const activites = {
         ["Forfait 10 tours", "299 € uniquement sur demande : idéal pour progresser toute la saison.", "repetition"],
       ],
     },
-    sections: [
-      {
-        eyebrow: "Wakesurf",
-        titre: "Envie de surfer la vague sans corde ?",
-        textes: [
-          "Le wakesurf se pratique à l’arrière du bateau : après quelques essais, vous lâchez la corde et surfez la vague créée par le sillage.",
-          "Tour simple, leçon enfant ou adulte : le wakesurf se réserve par téléphone au 06 65 48 06 06.",
-        ],
-        image: "wakesurf",
-        inverse: true,
-      },
-    ],
+    sections: [],
     galerie: [],
   },
 

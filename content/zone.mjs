@@ -49,7 +49,7 @@ export const zonePour = {
   },
   wakeboard: {
     titre: "Wakeboard à Mandelieu, près de Cannes et Théoule-sur-Mer",
-    intro: "Le golfe de la Napoule offre le matin une mer calme, idéale pour le wakeboard et le wakesurf : un spot à quelques minutes de Cannes et de Théoule-sur-Mer.",
+    intro: "Le golfe de la Napoule offre le matin une mer calme, idéale pour le wakeboard et le ski nautique : un spot à quelques minutes de Cannes et de Théoule-sur-Mer.",
   },
   "ski-nautique": {
     titre: "Ski nautique à Mandelieu, près de Cannes et Théoule-sur-Mer",

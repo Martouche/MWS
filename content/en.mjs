@@ -37,9 +37,6 @@ export const SLUGS_EN = {
   "bouee-tractee-enfant": "tube-ride-child",
   "wakeboard-tour-simple": "wakeboard-single-ride",
   "wakeboard-lecon-adulte": "wakeboard-lesson",
-  "wakesurf-tour-simple": "wakesurf-single-ride",
-  "wakesurf-lecon-enfant": "wakesurf-lesson-child",
-  "wakesurf-lecon-adulte": "wakesurf-lesson-adult",
   "ski-nautique-tour-simple": "water-ski-single-ride",
   "ski-nautique-lecon-adulte": "water-ski-lesson",
   "pack-parachute-ascensionnel-bouee-tractee": "parasailing-tube-ride-package",
@@ -53,7 +50,6 @@ export const categoriesEn = {
   randonnee: { nom: "Jet Ski Tours" },
   bouee: { nom: "Towable tube rides" },
   wakeboard: { nom: "Wakeboard" },
-  wakesurf: { nom: "Wakesurf" },
   ski: { nom: "Water skiing" },
   packs: { nom: "Packages" },
 };
@@ -281,46 +277,6 @@ export const produitsEn = {
     texte: [
       "Beginners learn to get up and hold the wake; younger riders quickly find their balance and gain confidence. More advanced riders get help from their driver to master new tricks.",
       "Wakeboarding gives you that gliding feeling very quickly: in a friendly atmosphere, progress at your own pace in the Bay of Mandelieu.",
-    ],
-    points: WATERSPORTS_POINTS,
-  },
-
-  "wakesurf-tour-simple": {
-    nom: "Wakesurf Single Ride",
-    unite: "per person",
-    age: "All ages",
-    title: "Wakesurfing near Cannes – Mandelieu | Single Ride",
-    description: "Wakesurf ride in Mandelieu, near Cannes and Théoule, with a state-qualified instructor. €35 per person. Book by phone!",
-    accroche: "Surf the boat’s wake, rope-free, in the Bay of Mandelieu.",
-    texte: [
-      "Towed by a boat then released on its wake, you surf behind the boat standing sideways. After a few tries, you hold the wave and may even try jumps.",
-      "Wakesurfing is without doubt one of the most accessible and exhilarating water board sports. A board sport for everyone.",
-    ],
-    points: WATERSPORTS_POINTS,
-  },
-  "wakesurf-lecon-enfant": {
-    nom: "Wakesurf Lesson – Child",
-    unite: "per person",
-    age: "Aged 3 to 10",
-    title: "Wakesurf Lesson for Kids near Cannes – Mandelieu",
-    description: "Wakesurf lesson for children in Mandelieu, near Cannes and Théoule, with a state-qualified instructor. €40 per person. Book by phone!",
-    accroche: "A wakesurf lesson for children, with a state-qualified instructor.",
-    texte: [
-      "Make progress with a professional instructor from the first ride. He guides children step by step to stand up on the board and glide in the boat’s wake.",
-      "Laughs guaranteed: have fun on the water while learning.",
-    ],
-    points: WATERSPORTS_POINTS,
-  },
-  "wakesurf-lecon-adulte": {
-    nom: "Wakesurf Lesson – Adult",
-    unite: "per person",
-    age: "From 13 years old",
-    title: "Wakesurf Lesson near Cannes – Mandelieu | Adult",
-    description: "Wakesurf lesson in Mandelieu, near Cannes and Théoule, with a state-qualified instructor, beginner or advanced. €55 per person. Book by phone!",
-    accroche: "Beginner or advanced wakesurfing with a state-qualified instructor.",
-    texte: [
-      "Towed by a boat like water skiing but standing sideways, you learn to move on the wave behind the boat, then to surf it without the rope.",
-      "In a friendly atmosphere, from beginner to improver: wakesurfing, a board sport for everyone.",
     ],
     points: WATERSPORTS_POINTS,
   },
@@ -631,14 +587,14 @@ export const activitesEn = {
   },
 
   wakeboard: {
-    title: "Wakeboarding & Wakesurfing near Cannes – Mandelieu",
-    description: "Wakeboarding and wakesurfing in Mandelieu, near Cannes and Théoule: rides from €35, lessons with a state-qualified instructor, calm morning sea.",
+    title: "Wakeboarding near Cannes – Mandelieu | Rides & Lessons",
+    description: "Wakeboarding in Mandelieu, near Cannes and Théoule: rides from €35, lessons with a state-qualified instructor, calm morning sea.",
     nom: "Wakeboard",
-    h1: "Wakeboarding & wakesurfing in Mandelieu – Théoule",
+    h1: "Wakeboarding in Mandelieu – Théoule",
     kicker: "A unique gliding feeling",
     tagline: "Beginners · Improvers · State-qualified instructor",
     faits: [["Single ride", "€35"], ["Lesson", "€50"], ["Mornings", "calm sea"]],
-    tarifsTitre: "Wakeboard & wakesurf: our prices",
+    tarifsTitre: "Wakeboard: our prices",
     intro: {
       eyebrow: "Board sports",
       titre: "Wakeboarding in the Gulf of La Napoule: from your first rides",
@@ -655,16 +611,7 @@ export const activitesEn = {
         ["10-ride pass", "€299, on request only: ideal to progress all season long.", "repetition"],
       ],
     },
-    sections: [
-      {
-        eyebrow: "Wakesurf",
-        titre: "Fancy surfing the wave without a rope?",
-        textes: [
-          "Wakesurfing happens behind the boat: after a few tries, you let go of the rope and surf the wave created by the wake.",
-          "Single ride, child or adult lesson: wakesurfing is booked by phone on +33 6 65 48 06 06.",
-        ],
-      },
-    ],
+    sections: [],
   },
 
   "ski-nautique": {
@@ -735,7 +682,7 @@ export const zonePourEn = {
   "location-jet-ski": { titre: "Jet ski rental in Mandelieu, next to Cannes and Théoule", intro: "Fancy a jet ski in Cannes or Théoule-sur-Mer? Our centre in Mandelieu-la-Napoule is the ideal starting point: the Bay of Cannes and the coves of the Esterel are minutes away by water." },
   "randonnee-jet-ski": { titre: "Jet ski tours in the Bay of Cannes from Mandelieu", intro: "Our jet ski tours leave from Mandelieu-la-Napoule to explore the Bay of Cannes, the Lérins Islands and the calanques of Théoule-sur-Mer, guided by a state-qualified instructor." },
   "bouee-tractee": { titre: "Tube rides in Mandelieu, between Cannes and Théoule-sur-Mer", intro: "Laughs guaranteed in the Gulf of La Napoule: tube rides leave from La Rague beach, minutes from Cannes and Théoule-sur-Mer, no booking needed." },
-  wakeboard: { titre: "Wakeboarding in Mandelieu, near Cannes and Théoule-sur-Mer", intro: "In the morning, the Gulf of La Napoule offers a calm sea, ideal for wakeboarding and wakesurfing: a spot minutes from Cannes and Théoule-sur-Mer." },
+  wakeboard: { titre: "Wakeboarding in Mandelieu, near Cannes and Théoule-sur-Mer", intro: "In the morning, the Gulf of La Napoule offers a calm sea, ideal for wakeboarding and water skiing: a spot minutes from Cannes and Théoule-sur-Mer." },
   "ski-nautique": { titre: "Water skiing in Mandelieu, near Cannes and Théoule-sur-Mer", intro: "Learn or improve your water skiing in the Gulf of La Napoule, on the calm morning water, minutes from Cannes and Théoule-sur-Mer." },
 };
 

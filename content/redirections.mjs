@@ -34,6 +34,14 @@ export const redirections = [
   ["/en/product/water-ski-lesson-child/", "/en/product/water-ski-lesson/"],
   ["/en/product/water-ski-lesson-adult/", "/en/product/water-ski-lesson/"],
 
+  // Le wakesurf n'est plus proposé.
+  ["/produit/wakesurf-tour-simple/", "/wakeboard/"],
+  ["/produit/wakesurf-lecon-enfant/", "/wakeboard/"],
+  ["/produit/wakesurf-lecon-adulte/", "/wakeboard/"],
+  ["/en/product/wakesurf-single-ride/", "/en/wakeboarding/"],
+  ["/en/product/wakesurf-lesson-child/", "/en/wakeboarding/"],
+  ["/en/product/wakesurf-lesson-adult/", "/en/wakeboarding/"],
+
   // « Carte cadeau » devenue « Bon cadeau ».
   ["/carte-cadeau/", "/bon-cadeau/"],
   ["/en/gift-card/", "/en/gift-voucher/"],

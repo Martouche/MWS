@@ -32,6 +32,16 @@
     document.addEventListener('click', function (e) { if (!e.target.closest('.dropdown')) setDD(false); });
   }
 
+  /* ---------- Bouton d'appel : téléphone ou WhatsApp ---------- */
+  var apBtn = $('.header__call[aria-controls]'), apMenu = $('#appel-menu');
+  function setAp(open) { if (!apBtn) return; apBtn.setAttribute('aria-expanded', open); apMenu.classList.toggle('is-open', open); }
+  if (apBtn) {
+    apBtn.addEventListener('click', function (e) { e.stopPropagation(); setAp(apBtn.getAttribute('aria-expanded') !== 'true'); });
+    apMenu.addEventListener('click', function (e) { if (e.target.closest('a')) setAp(false); });
+    document.addEventListener('click', function (e) { if (!e.target.closest('.appel')) setAp(false); });
+    document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && apBtn.getAttribute('aria-expanded') === 'true') { setAp(false); apBtn.focus(); } });
+  }
+
   /* ---------- Burger / tiroir ---------- */
   var burger = $('.burger'), drawer = $('#drawer');
   function setMenu(open) {
