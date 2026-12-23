@@ -120,15 +120,15 @@ export const activites = {
         ["Sans permis bateau", "Nos machines sont puissantes et faciles à manœuvrer, même pour les novices.", "sansPermis"],
         ["Seul ou à deux", "Le prix reste le même, que vous soyez un ou deux sur le jet ski.", "duo"],
         ["Tout compris", "Carburant, équipement et assurance inclus.", "carburant"],
-        ["Pièce d’identité", "Obligatoire pour tous les conducteurs, avec ou sans réservation. Autorisation parentale pour les moins de 16 ans.", "identite"],
+        ["Pièce d’identité", "Obligatoire pour le conducteur, dès 16 ans, pas pour le passager. Autorisation parentale de 16 à 18 ans.", "identite"],
       ],
     },
     comment: {
       titre: "Comment ça marche ?",
       etapes: [
         { titre: "Le briefing", texte: "À votre arrivée sur la base nautique, un briefing vous explique le fonctionnement de la machine et la réglementation sur l’eau.", icone: "briefing" },
-        { titre: "C’est parti !", texte: "Vous partez sur votre jet ski, carburant, équipement et assurance compris, pour 30 minutes, 45 minutes ou 1 heure de navigation libre.", icone: "jetski" },
-        { titre: "Pièces d’identité", texte: "Accessible à partir de 16 ans (autorisation parentale obligatoire pour les mineurs). Pièces d’identité obligatoires pour tous les conducteurs !", icone: "identite" },
+        { titre: "C’est parti !", texte: "Vous partez sur votre jet ski, carburant, équipement et assurance compris, pour 30 minutes, 45 minutes ou 1 heure de navigation libre. Votre ticket est valable de 11 h à 17 h.", icone: "jetski" },
+        { titre: "Pièce d’identité", texte: "Conducteur dès 16 ans, avec autorisation parentale de 16 à 18 ans. Pièce d’identité obligatoire pour le conducteur, pas pour le passager.", icone: "identite" },
       ],
     },
     avantages: {
@@ -150,7 +150,7 @@ export const activites = {
         eyebrow: "Pour tous les amoureux d’adrénaline",
         titre: "Débutant ou pilote confirmé, lancez-vous !",
         textes: [
-          "Le jet ski est accessible à tous à partir de 4 ans (accompagnés d’un adulte). Nos sessions sont conçues pour vous plonger dans un univers de sensations fortes, où la baie de Mandelieu – Théoule devient votre terrain de jeu. Débutant ou pilote expert, chacun trouve son rythme.",
+          "Il faut avoir 16 ans pour piloter ; les enfants peuvent monter comme passagers dès 4 ans, avec un adulte. Nos sessions sont conçues pour vous plonger dans un univers de sensations fortes, où la baie de Mandelieu – Théoule devient votre terrain de jeu. Débutant ou pilote expert, chacun trouve son rythme.",
           "Nos moniteurs expérimentés vous accompagnent à chaque étape : briefing détaillé pour une prise en main en toute confiance et conseils avisés pour profiter au mieux de votre location.",
         ],
         image: "jet-ski-location-amies",
@@ -193,7 +193,7 @@ export const activites = {
         titre: "Petit déjeuner puis cap sur les îles de Lérins et l’Esterel",
         textes: [
           "Commencez votre journée en beauté avec un petit déjeuner face à la mer sur notre ponton. Profitez de ce moment privilégié pour échanger avec nos moniteurs expérimentés et rencontrer d’autres passionnés d’aventure.",
-          "Partez ensuite pour deux heures de déconnexion totale : plongez dans les eaux cristallines qui entourent les îles de Lérins et le massif de l’Esterel. Une fusion parfaite entre l’excitation du jet ski sans permis et la beauté naturelle des îles.",
+          "Partez ensuite pour deux heures de déconnexion totale : plongez dans les eaux cristallines qui entourent les îles de Lérins et le massif de l’Esterel. Départ à 9 h (9 h 30 en avril et mai), rendez-vous 30 minutes avant.",
         ],
         image: "iles-lerins-saint-honorat",
         lien: { href: "/produit/randonnee-jet-ski-petit-dejeuner/", label: "Réserver la randonnée petit déjeuner" },
@@ -203,7 +203,7 @@ export const activites = {
         titre: "Coucher de soleil sur le massif de l’Esterel, face à Théoule",
         textes: [
           "Plongez dans une palette de couleurs éblouissantes. Imaginez-vous sur un jet ski, traversant les eaux calmes tandis que le soleil embrase le ciel et teinte l’horizon de nuances éclatantes.",
-          "Explorez les paysages mystérieux et les criques cachées de l’Esterel, joyau secret de la Côte d’Azur. Accessible dès 16 ans, en solo ou en duo : carburant, équipement et assurance inclus.",
+          "Explorez les paysages mystérieux et les criques cachées de l’Esterel, joyau secret de la Côte d’Azur. Dès 16 ans, en solo ou en duo : carburant, équipement et assurance inclus. Départs à 18 h et 19 h (18 h uniquement en avril et mai), rendez-vous 30 minutes avant.",
         ],
         image: "jet-ski-coucher-soleil",
         inverse: true,
@@ -214,7 +214,7 @@ export const activites = {
         titre: "Rando du midi : les calanques de Théoule-sur-Mer au zénith",
         textes: [
           "La randonnée du midi vous plonge au cœur d’une aventure ensoleillée entre mer turquoise et falaises volcaniques. Explorez les criques cachées et les paysages sauvages de l’Esterel sous une lumière éclatante.",
-          "Une sortie dynamique et rafraîchissante, idéale pour faire le plein de sensations entre amis, en couple ou en famille. Rendez-vous à 11 h 30 pour un départ à midi.",
+          "Une sortie dynamique et rafraîchissante, idéale pour faire le plein de sensations entre amis, en couple ou en famille. Rendez-vous à 11 h 30, départ à 12 h.",
         ],
         image: "esterel-roches-rouges",
         lien: { href: "/produit/randonnee-midi/", label: "Réserver la randonnée du midi" },
@@ -233,7 +233,7 @@ export const activites = {
       titre: "Nos itinéraires de rando jet ski entre Cannes, Mandelieu et Théoule",
       items: [
         { titre: "En direction de l’Esterel", texte: "Site volcanique remarquable de la Côte d’Azur : le rouge flamboyant des roches plonge dans le bleu intense de la mer, entre collines de maquis, criques secrètes et calanques impressionnantes." },
-        { titre: "En direction des îles de Lérins", texte: "Un cadre idyllique à la nature préservée, où les piscines d’eau turquoise côtoient les pins parasols, entre les mystères du Masque de fer et la quiétude des moines cisterciens." },
+        { titre: "En direction des îles de Lérins", texte: "Avec la randonnée petit déjeuner : un cadre idyllique à la nature préservée, où les piscines d’eau turquoise côtoient les pins parasols, entre les mystères du Masque de fer et la quiétude des moines cisterciens." },
       ],
       conclusion: "Si la chance est avec nous, vous croiserez peut-être des dauphins et des poissons-lunes lors des pauses baignade dans la chaleur accueillante de la Méditerranée.",
     },
@@ -244,19 +244,19 @@ export const activites = {
   "bouee-tractee": {
     url: "/bouee-tractee/",
     title: "Bouée Tractée Mandelieu – Cannes, Théoule-sur-Mer",
-    description: "Bouée tractée à Mandelieu, près de Cannes et Théoule : bouée ou canapé tracté jusqu’à 8 personnes, dès 20 €, sans réservation. Fous rires garantis !",
+    description: "Bouée tractée à Mandelieu, près de Cannes et Théoule : bouée ou canapé, de 2 à 8 personnes, dès 20 €. Ticket en ligne ou sur place, valable de 9 h à 18 h.",
     nom: "Bouée tractée",
     h1: "Bouée tractée à Mandelieu, près de Cannes & Théoule",
     kicker: "Accrochez-vous bien, ça va secouer !",
     tagline: "Bouée · Canapé tracté · Jusqu’à 8 personnes",
     hero: "bouee-tractee-groupe",
-    faits: [["Jusqu’à", "8 personnes"], ["Sans", "réservation"], ["À partir de", "20 €"]],
+    faits: [["Jusqu’à", "8 personnes"], ["Ticket valable", "9 h – 18 h"], ["À partir de", "20 €"]],
     categories: ["bouee"],
     intro: {
       eyebrow: "Vous aimez les sensations fortes ?",
       titre: "Fous rires en perspective dans le golfe de la Napoule !",
       textes: [
-        "Disponible sans réservation : venez directement nous voir à la base nautique pour faire de la bouée tractée. Le fun sera au rendez-vous !",
+        "Achetez votre ticket en ligne ou venez directement à la base : il est valable de 9 h à 18 h. Il faut être au moins 2 pour embarquer.",
         "Tractée par le bateau, la bouée vous apporte des sensations de vitesse et d’adrénaline intenses. Vous aimerez cette activité entouré de vos amis, en famille, pour un anniversaire ou un enterrement de vie de garçon ou de jeune fille.",
       ],
       image: "bouee-tractee-joie",
@@ -265,7 +265,7 @@ export const activites = {
       titre: "L’essentiel",
       items: [
         ["Dès 3 ans", "Encadrée et accessible à tous, les enfants accompagnés d’un adulte.", "enfant"],
-        ["Jusqu’à 8 personnes", "Choisissez la bouée que vous préférez en arrivant : canapé (8 places) ou plate (6 places).", "bouee"],
+        ["De 2 à 8 personnes", "Choisissez la bouée que vous préférez en arrivant : canapé (8 places) ou plate (6 places).", "bouee"],
         ["Vitesse adaptée", "Notre équipe de professionnels vous conduit à votre allure, en toute sécurité.", "vitesse"],
         ["Matériel contrôlé", "Notre équipe technique vérifie l’équipement et les conditions de mer avant chaque sortie.", "controle"],
       ],
@@ -301,7 +301,7 @@ export const activites = {
       titre: "Wakeboard dans le golfe de la Napoule : dès vos premiers tours",
       textes: [
         "Tracté par un bateau comme en ski nautique, mais en position « de côté » (comme en snowboard ou en skateboard), vous surfez la vague après quelques essais, voire tentez des sauts en prenant appui sur celle-ci.",
-        "Le wakeboard est sans aucun doute un des sports de glisse aquatique les plus accessibles. Dans une ambiance conviviale, de l’initiation au perfectionnement, encadré par un moniteur breveté d’État : un sport de glisse pour tous.",
+        "Le wakeboard est sans aucun doute un des sports de glisse aquatique les plus accessibles. Dans une ambiance conviviale, de l’initiation au perfectionnement, encadré par un moniteur breveté d’État, il se pratique dès 10 ans.",
       ],
       image: "ski-nautique-baie",
     },
@@ -320,17 +320,17 @@ export const activites = {
   "ski-nautique": {
     url: "/ski-nautique/",
     title: "Ski Nautique Mandelieu – Théoule, Cannes | Cours & Tours",
-    description: "Ski nautique à Mandelieu, près de Théoule et Cannes : tour dès 35 €, leçons enfant et adulte avec moniteur diplômé d’État, sans limite d’âge. Réservez !",
+    description: "Ski nautique à Mandelieu, près de Théoule et Cannes : tour dès 35 €, leçons avec moniteur diplômé d’État, dès 10 ans. Réservez !",
     nom: "Ski nautique",
     h1: "Ski nautique à Mandelieu – Théoule",
     kicker: "Le sport de glisse le plus rapide à assimiler",
-    tagline: "Dès le plus jeune âge · Moniteur diplômé d’État",
+    tagline: "Dès 10 ans · Moniteur diplômé d’État",
     hero: "ski-nautique",
-    faits: [["Tour simple", "35 €"], ["Leçon", "50 €"], ["Sans", "limite d’âge"]],
+    faits: [["Tour simple", "35 €"], ["Leçon", "50 €"], ["Dès", "10 ans"]],
     categories: ["ski"],
     intro: {
       eyebrow: "Session glisse",
-      titre: "Ski nautique à Mandelieu, dès le plus jeune âge",
+      titre: "Ski nautique à Mandelieu, dès 10 ans",
       textes: [
         "Dès vos premiers tours, découvrez des sensations de glisse uniques avec le ski nautique. L’activité est très instinctive : c’est le sport de glisse le plus rapide à assimiler !",
         "Tracté par un bateau comme en wakeboard, mais en position « de face », vous skiez la vague après quelques essais, voire tentez des sauts en prenant appui sur celle-ci.",
@@ -340,7 +340,7 @@ export const activites = {
     essentiel: {
       titre: "Pourquoi le ski nautique chez nous ?",
       items: [
-        ["Pas de limite d’âge", "Un sport de glisse pour tous, de l’initiation au perfectionnement.", "enfant"],
+        ["Dès 10 ans", "De l’initiation au perfectionnement, seul derrière le bateau.", "enfant"],
         ["Moniteur diplômé d’État", "Dans une ambiance conviviale, votre pilote vous guide dès le premier tour.", "medaille"],
         ["Forfait 10 tours", "299 € uniquement sur demande : idéal pour progresser toute la saison.", "repetition"],
       ],

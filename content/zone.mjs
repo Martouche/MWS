@@ -45,7 +45,7 @@ export const zonePour = {
   },
   "bouee-tractee": {
     titre: "Bouée tractée à Mandelieu, entre Cannes et Théoule-sur-Mer",
-    intro: "Fous rires garantis dans le golfe de la Napoule : la bouée tractée part de la plage de la Rague, à quelques minutes de Cannes et de Théoule-sur-Mer, sans réservation.",
+    intro: "Fous rires garantis dans le golfe de la Napoule : la bouée tractée part de la plage de la Rague, à quelques minutes de Cannes et de Théoule-sur-Mer, tous les jours de 9 h à 18 h.",
   },
   wakeboard: {
     titre: "Wakeboard à Mandelieu, près de Cannes et Théoule-sur-Mer",

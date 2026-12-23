@@ -14,10 +14,26 @@
 
   /* ---------- Header : ombre au scroll + CTA mobile ---------- */
   var header = $('#header'), mcta = $('[data-mcta]');
+  // Bouton « Réserver » fixe : caché tant que le module de réservation est à l'écran (il le
+  // masquerait) et, sur une fiche produit, tant que le bouton principal est visible.
+  var ctaFiche = $('[data-cta-fiche]'), aLEcran = [];
+  var majMcta = function (y) {
+    if (mcta) mcta.classList.toggle('is-visible', !aLEcran.length && (!!ctaFiche || y > 480));
+  };
+  if (mcta && 'IntersectionObserver' in window) {
+    var obsMcta = new IntersectionObserver(function (entrees) {
+      entrees.forEach(function (e) {
+        aLEcran = aLEcran.filter(function (el) { return el !== e.target; });
+        if (e.isIntersecting) aLEcran.push(e.target);
+      });
+      majMcta(window.scrollY);
+    });
+    $$('iframe[data-wa-resa]').concat(ctaFiche || []).forEach(function (el) { obsMcta.observe(el); });
+  }
   var onScroll = function () {
     var y = window.scrollY;
     header.classList.toggle('is-scrolled', y > 40);
-    if (mcta) mcta.classList.toggle('is-visible', y > 480);
+    majMcta(y);
   };
   // Lecture de scrollY différée au « load » : au démarrage, elle forcerait un
   // calcul de mise en page complet avant le premier affichage (tâche longue).

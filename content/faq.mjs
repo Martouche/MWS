@@ -47,7 +47,7 @@ export const questions = [
     q: "Quels sont les tarifs du jet ski ?",
     r: [
       "Location de jet ski sans permis : 90 € les 30 minutes, 120 € les 45 minutes et 160 € l’heure (prix par jet ski, seul ou à deux).",
-      "Randonnées en jet ski : 130 € pour la randonnée coucher de soleil ou du midi (plus d’1 heure), 200 € pour la randonnée petit déjeuner de 2 heures vers les îles de Lérins et l’Esterel.",
+      "Randonnées en jet ski : 130 € pour la randonnée coucher de soleil ou du midi (1 heure), 200 € pour la randonnée petit déjeuner de 2 heures vers les îles de Lérins et l’Esterel.",
     ],
     pages: ["location-jet-ski", "randonnee-jet-ski"],
   },
@@ -58,13 +58,13 @@ export const questions = [
   },
   {
     q: "Quels documents apporter pour le jet ski ?",
-    r: "Une pièce d’identité est obligatoire pour tous les conducteurs, avec ou sans réservation. Les conducteurs mineurs doivent présenter l’autorisation parentale, disponible sur notre page « Formulaire autorisation mineur ».",
-    html: `<p>Une pièce d’identité est obligatoire pour tous les conducteurs, avec ou sans réservation. Les conducteurs mineurs doivent présenter l’autorisation parentale, à remplir sur notre page <a href="/formulaire-attestation-dautorisation-mineure/">formulaire d’autorisation mineur</a>.</p>`,
+    r: "Une pièce d’identité est obligatoire pour le conducteur, dès 16 ans ; le passager n’en a pas besoin. De 16 à 18 ans, le conducteur doit aussi présenter l’autorisation parentale, disponible sur notre page « Formulaire autorisation mineur ».",
+    html: `<p>Une pièce d’identité est obligatoire pour le conducteur, dès 16 ans ; le passager n’en a pas besoin. De 16 à 18 ans, le conducteur doit aussi présenter l’autorisation parentale, à remplir sur notre page <a href="/formulaire-attestation-dautorisation-mineure/">formulaire d’autorisation mineur</a>.</p>`,
     pages: ["location-jet-ski", "randonnee-jet-ski"],
   },
   {
     q: "Faut-il réserver la bouée tractée ?",
-    r: "Non, la bouée tractée est disponible sans réservation : venez directement à la base nautique. Vous choisissez votre bouée en arrivant, jusqu’à 8 personnes en même temps.",
+    r: "Achetez votre ticket en ligne ou venez directement à la base : il est valable de 9 h à 18 h. Il faut être 2 au minimum et vous pouvez monter jusqu’à 8. Vous choisissez votre bouée en arrivant.",
     pages: ["bouee-tractee"],
   },
   {

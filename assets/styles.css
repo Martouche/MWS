@@ -477,21 +477,21 @@ body.menu-open{overflow:hidden}
 .pdp__card h1{font-size:clamp(26px,3.6vw,38px);font-weight:700;letter-spacing:-.03em;line-height:1.1;margin:8px 0 12px}
 .pdp__card .price{margin:10px 0 14px}
 .pdp__card .lead{margin-bottom:14px}
-.resa{margin:18px 0 0;border-radius:22px;background:var(--c-bg);padding:16px;scroll-margin-top:100px}
-.resa__titre{font-weight:700;margin:0 0 4px;font-size:15px}
-.resa__info{margin:0 0 10px;font-size:13.5px;color:var(--c-ink-soft)}
-.resa-wa{max-width:1180px;margin:0 auto;padding:clamp(40px,6vw,72px) var(--gutter) 0;scroll-margin-top:80px}
+.pdp__card .stars--google{margin:0;text-decoration:none}
+.pdp__card .stars--google:hover span{text-decoration:underline;text-underline-offset:3px}
+.pdp__cles{margin:0 0 18px}
+.pdp__cta .btn{width:100%}
+.pdp__tel{margin:12px 0 0;text-align:center;font-size:14.5px;color:var(--c-ink-soft)}
+.pdp__infos{align-items:start}
+.pdp__infos .panel .ticks{margin:14px 0 0}
+.pdp__infos .panel a{text-decoration:underline;text-underline-offset:3px}
+.pdp__desc .split .pdp__bon{font-size:clamp(20px,2.4vw,24px);margin:0}
+.resa-wa{max-width:1180px;margin:0 auto;padding:clamp(28px,5vw,56px) var(--gutter) 0;scroll-margin-top:0}
+.resa-wa > .h2{margin:0 0 18px}
 .resa-wa-section{scroll-margin-top:70px}
 .resa-wa-section .resa-wa{max-width:none;padding:0;margin:28px 0 0}
 .resa-wa__titre{font-size:clamp(20px,2.6vw,26px);font-weight:700;margin:0 0 14px;scroll-margin-top:100px}
-.phone-box{display:flex;gap:14px;align-items:center;margin-top:14px;padding:14px 16px;border-radius:20px;border:1px dashed #c9d3e6}
-.phone-box svg{width:22px;height:22px;color:var(--c-primary);flex:none}
-.phone-box p{margin:0;font-size:14px;color:var(--c-ink-soft)}
-.phone-box a{font-weight:700;color:var(--c-ink);font-size:17px}
 .pdp__desc{padding-top:clamp(40px,6vw,72px)}
-.encart{border-radius:28px;background:var(--c-card);padding:clamp(22px,3vw,32px);margin-top:24px}
-.encart h3{margin:0 0 8px;font-size:19px;font-weight:700}
-.encart p{margin:0;color:var(--c-ink-soft)}
 
 /* Texte long (pages légales, formulaire) */
 .prose{background:#fff;border-radius:40px;padding:clamp(24px,5vw,60px);box-shadow:var(--shadow);max-width:920px;margin:0 auto}
@@ -674,3 +674,18 @@ body.menu-open .mcta,body.consent-open .mcta{transform:translateY(160%)}
 }
 @media (max-width:479px){.header{column-gap:6px;padding-left:12px}.header .header__gift{margin-left:-4px}.header .lang__opt{min-width:32px;padding:0 6px}}
 @media (max-width:399px){.header .logo img{height:26px;width:auto}}
+
+/* Fiche produit sur mobile : prix et bouton le plus haut possible (points clés sous le bouton) */
+@media (max-width:859px){
+  .pdp{gap:16px}
+  .pdp__gallery{position:relative}
+  .pdp__main{border-radius:24px;aspect-ratio:16/10}
+  .pdp__thumbs{position:absolute;left:12px;bottom:12px;grid-template-columns:repeat(3,52px);gap:8px}
+  .pdp__thumbs li,.pdp__thumb{border-radius:12px}
+  .pdp__thumb{opacity:1}
+  .pdp__card{display:flex;flex-direction:column;border-radius:24px;padding:20px}
+  .pdp__card h1{font-size:25px;margin:6px 0 10px}
+  .pdp__card .stars--google{align-self:flex-start}
+  .pdp__card .lead{font-size:16px}
+  .pdp__cles{order:2;margin:18px 0 0}
+}

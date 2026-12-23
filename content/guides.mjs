@@ -40,7 +40,7 @@ export const guides = {
       {
         titre: "Quels documents apporter ?",
         html: [
-          "<p>Une <strong>pièce d’identité est obligatoire pour chaque conducteur</strong>, avec ou sans réservation. Pour un conducteur de 16 ou 17 ans, ajoutez l’autorisation parentale signée.</p>",
+          "<p>Une <strong>pièce d’identité est obligatoire pour chaque conducteur</strong> ; le passager n’en a pas besoin. Pour un conducteur de 16 ou 17 ans, ajoutez l’autorisation parentale signée.</p>",
           "<p>Prévoyez un maillot de bain, de la crème solaire et des lunettes de soleil avec un cordon. Le gilet de sauvetage, le carburant et l’assurance sont fournis.</p>",
         ],
       },
@@ -69,7 +69,7 @@ export const guides = {
     faq: [
       { q: "Faut-il savoir nager pour faire du jet ski ?", r: "Le gilet de sauvetage est obligatoire et porté pendant toute la sortie. Signalez-nous si vous n’êtes pas à l’aise dans l’eau : le moniteur adaptera ses conseils." },
       { q: "Peut-on faire du jet ski à deux sans permis ?", r: "Oui : le jet ski accueille deux personnes et le prix reste le même. Les deux passagers peuvent alterner la conduite s’ils ont tous les deux au moins 16 ans et une pièce d’identité." },
-      { q: "Faut-il réserver ?", r: "C’est conseillé en été pour garantir votre créneau. La location reste possible sans réservation selon les disponibilités, entre 9 h et 19 h." },
+      { q: "Faut-il réserver ?", r: "C’est conseillé en été pour garantir votre créneau. Votre ticket de location est valable de 11 h à 17 h le jour choisi : venez quand vous voulez dans ce créneau." },
     ],
   },
 
@@ -94,7 +94,7 @@ export const guides = {
       {
         titre: "Prix d’une randonnée en jet ski",
         html: [
-          "<table class=\"tableau\"><thead><tr><th scope=\"col\">Randonnée</th><th scope=\"col\">Durée</th><th scope=\"col\">Prix par jet ski</th></tr></thead><tbody><tr><td><a href=\"/produit/randonnee-midi/\">Randonnée du midi</a> (Esterel)</td><td>Plus d’1 h</td><td>130 €</td></tr><tr><td><a href=\"/produit/randonnee-jet-ski-coucher-de-soleil/\">Coucher de soleil</a> (Esterel)</td><td>Plus d’1 h</td><td>130 €</td></tr><tr><td><a href=\"/produit/randonnee-jet-ski-petit-dejeuner/\">Petit déjeuner</a> (îles de Lérins)</td><td>2 h</td><td>200 €</td></tr></tbody></table>",
+          "<table class=\"tableau\"><thead><tr><th scope=\"col\">Randonnée</th><th scope=\"col\">Durée</th><th scope=\"col\">Prix par jet ski</th></tr></thead><tbody><tr><td><a href=\"/produit/randonnee-midi/\">Randonnée du midi</a> (Esterel)</td><td>1 h</td><td>130 €</td></tr><tr><td><a href=\"/produit/randonnee-jet-ski-coucher-de-soleil/\">Coucher de soleil</a> (Esterel)</td><td>1 h</td><td>130 €</td></tr><tr><td><a href=\"/produit/randonnee-jet-ski-petit-dejeuner/\">Petit déjeuner</a> (îles de Lérins)</td><td>2 h</td><td>200 €</td></tr></tbody></table>",
           "<p>La randonnée est encadrée par un moniteur qui choisit l’itinéraire selon la météo : elle permet d’aller plus loin qu’en location, en toute sécurité.</p>",
         ],
         image: "jet-ski-coucher-soleil",
@@ -109,7 +109,7 @@ export const guides = {
       {
         titre: "Comment payer moins cher ?",
         html: [
-          "<ul><li><strong>Partagez le jet ski à deux</strong> : le prix est le même pour une ou deux personnes.</li><li><strong>Combinez les activités</strong> : le <a href=\"/produit/parachute-ascensionnel-jet-ski/\">pack parachute ascensionnel + jet ski</a> est à 85 € par personne (pour 2 personnes).</li><li><strong>Offrez-le</strong> : un bon cadeau est disponible à l’achat en ligne.</li></ul>",
+          "<ul><li><strong>Partagez le jet ski à deux</strong> : le prix est le même pour une ou deux personnes.</li><li><strong>Combinez les activités</strong> : le <a href=\"/produit/parachute-ascensionnel-jet-ski/\">pack parachute ascensionnel + jet ski</a> est à 85 € par personne (réservable par 2, 4, 6…).</li><li><strong>Offrez-le</strong> : un bon cadeau est disponible à l’achat en ligne.</li></ul>",
         ],
       },
       {
@@ -207,7 +207,7 @@ export const lerins = {
     {
       titre: "Deux façons d’aller aux îles de Lérins en jet ski",
       html: [
-        "<ul><li><strong><a href=\"/produit/randonnee-jet-ski-petit-dejeuner/\">La randonnée petit déjeuner (2 h, 200 € par jet ski)</a></strong> : petit déjeuner face à la mer sur notre ponton, puis deux heures de randonnée encadrée par un moniteur vers les îles de Lérins et l’Esterel. Rendez-vous à 8 h 30, départ à 9 h.</li><li><strong><a href=\"/produit/location-jet-ski-1-heure/\">La location d’une heure (160 € par jet ski)</a></strong> : la seule durée de location qui permet de rejoindre les îles en navigation libre. Nous vous donnons les meilleurs conseils d’itinéraire avant le départ.</li></ul>",
+        "<ul><li><strong><a href=\"/produit/randonnee-jet-ski-petit-dejeuner/\">La randonnée petit déjeuner (2 h, 200 € par jet ski)</a></strong> : petit déjeuner face à la mer sur notre ponton, puis deux heures de randonnée encadrée par un moniteur vers les îles de Lérins et l’Esterel. Départ à 9 h (9 h 30 en avril et mai), rendez-vous 30 minutes avant.</li><li><strong><a href=\"/produit/location-jet-ski-1-heure/\">La location d’une heure (160 € par jet ski)</a></strong> : la seule durée de location qui permet de rejoindre les îles en navigation libre. Nous vous donnons les meilleurs conseils d’itinéraire avant le départ.</li></ul>",
         "<p>Dans les deux cas, le prix est par jet ski, seul ou à deux, carburant, équipement et assurance compris. Conducteur dès 16 ans, avec une pièce d’identité.</p>",
       ],
       image: "petit-dejeuner-ponton",
